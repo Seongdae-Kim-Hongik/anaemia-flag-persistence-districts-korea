@@ -1,0 +1,52 @@
+{
+ "project": "anaemia-flag-persistence-districts-korea",
+ "mock": false,
+ "panel": "panel.csv",
+ "models": "models.csv",
+ "area_map": "area_map_229.csv",
+ "graphs": {
+  "g593": "graph_593.graph"
+ },
+ "n_area": 229,
+ "year_start": 2011,
+ "n_time": 14,
+ "base_rows": "fit",
+ "base_n_rows": 3200,
+ "main_id": "M00_main",
+ "hyp_vars": [
+  "z_walking_rate",
+  "z_moderate_pa_rate",
+  "z_public_sport_fac_per100k",
+  "z_village_sport_fac_per100k",
+  "z_obesity_rate",
+  "z_smoking_rate",
+  "z_high_risk_drinking",
+  "z_university_graduate_share",
+  "z_general_recipient_rate",
+  "z_screening_uptake"
+ ],
+ "control_vars": [
+  "z_urban_population_share",
+  "z_physicians_per_1000",
+  "z_sex_ratio",
+  "z_fiscal_autonomy",
+  "z_pop80_share"
+ ],
+ "group_denominators": {},
+ "criteria": {
+  "credible_same_min": [
+   4,
+   5
+  ],
+  "same_direction_min": [
+   4,
+   5
+  ]
+ },
+ "extra_files": [
+  "../../spec/model_list.csv",
+  "../../spec/robustness_denominators.csv",
+  "../../spec/standardisation_mean_sd.csv",
+  "../../scripts/30_model_spec.py"
+ ]
+}

@@ -1,0 +1,17 @@
+# Inputs and outputs are not part of the repository
+data/
+checks/
+panel/
+spec/
+runs/
+summary/
+results/
+logs/
+frozen/
+figs/
+panel.csv
+area_map_229.csv
+*.graph
+00_SHA256_*.txt
+__pycache__/
+.DS_Store
