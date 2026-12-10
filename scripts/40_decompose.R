@@ -10,7 +10,7 @@ v<-c(area=var(a),time_rw1=var(t),year_iid=var(y),area_year=var(i));print(round(v
 write.csv(data.frame(component=names(v),var=v,share=v/sum(v)),"results/decomposition_empirical_variance.csv",row.names=FALSE)
 saveRDS(list(area=a,time=t,yiid=y,id=i),"results/random_effect_means.rds")
 # As specified: median and 95% interval of the 1/tau hyperparameter draws, and the area-by-year / area ratio (per draw)
-sa<-function(k){set.seed(30);1/INLA::inla.rmarginal(4000,mh[[k]])}
+set.seed(30);sa<-function(k)1/INLA::inla.rmarginal(4000,mh[[k]]) # seed set once so the four marginals are drawn independently
 va<-sa("Precision for area");vi<-sa("Precision for id");vt<-sa("Precision for time");vy<-sa("Precision for yiid")
 q<-function(x)quantile(x,c(.5,.025,.975))
 H<-rbind(area_bym2=q(va),area_year=q(vi),time_rw1=q(vt),year_iid=q(vy),ratio_areayear_to_area=q(vi/va))

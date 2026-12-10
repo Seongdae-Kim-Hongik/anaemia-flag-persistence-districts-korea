@@ -2,7 +2,7 @@
 
 Analysis code for the paper "Do district differences in anaemia flags at national health screening persist? Fourteen years of district data from the Republic of Korea".
 
-Author: Seongdae Kim, SNU College, Seoul National University, Seoul, Republic of Korea (ORCID 0000-0002-1525-0091). Version 1.0.1, MIT licence.
+Author: Seongdae Kim, SNU College, Seoul National University, Seoul, Republic of Korea (ORCID 0000-0002-1525-0091). Version 1.0.2, MIT licence.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25051742 (all versions).
 
