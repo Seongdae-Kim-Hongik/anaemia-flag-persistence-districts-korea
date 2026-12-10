@@ -1,8 +1,8 @@
-# Step 2: build the 2011–2024 panel (3,206 cells, 3,200 fitted) from the v2 covariates and check empty cells, interpolated cells and VIF. The outcome is not used for VIF or variable selection.
+# Step 2: build the 2011–2024 panel (3,206 cells, 3,200 fitted) from the covariate panel and check empty cells, interpolated cells and VIF. The outcome is not used for VIF or variable selection.
 import os,hashlib,numpy as np,pandas as pd
 H=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));O=H;h=lambda p:hashlib.sha256(open(p,'rb').read()).hexdigest()
 os.makedirs(f'{O}/panel',exist_ok=True)
-CV,CF=f'{H}/data/covariates/covariates_v2.csv',f'{H}/data/covariates/covariates_v2_cell_status.csv'
+CV,CF=f'{H}/data/covariates/covariates.csv',f'{H}/data/covariates/covariates_cell_status.csv'
 assert h(CV).startswith('adec47ba64bace12') and h(CF).startswith('40e2de1b5d6d4c4d')
 F=['urban_population_share','physicians_per_1000','sex_ratio','fiscal_autonomy','pop80_share']
 HY=['walking_rate','moderate_pa_rate','public_sport_fac_per100k','village_sport_fac_per100k','obesity_rate','smoking_rate','high_risk_drinking','university_graduate_share','general_recipient_rate','screening_uptake']

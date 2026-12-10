@@ -5,7 +5,7 @@ F=['urban_population_share','physicians_per_1000','sex_ratio','fiscal_autonomy',
 HY=['walking_rate','moderate_pa_rate','public_sport_fac_per100k','village_sport_fac_per100k','obesity_rate','smoking_rate','high_risk_drinking','university_graduate_share','general_recipient_rate','screening_uptake']
 EDU,VIL,PUB,REC='university_graduate_share','village_sport_fac_per100k','public_sport_fac_per100k','general_recipient_rate'
 p=pd.read_csv(f'{O}/panel/panel_full_3206.csv',encoding='utf-8-sig',dtype={'sigungu_cd':str})
-fl=pd.read_csv(f'{O}/data/covariates/covariates_v2_cell_status.csv',encoding='utf-8-sig',dtype={'sigungu_cd':str})
+fl=pd.read_csv(f'{O}/data/covariates/covariates_cell_status.csv',encoding='utf-8-sig',dtype={'sigungu_cd':str})
 vi=fl[(fl.variable==VIL)&fl.flag.str.startswith('보간')].assign(vil_interp=1)[['sigungu_cd','year','vil_interp']]
 p=p.merge(vi,on=['sigungu_cd','year'],how='left',validate='one_to_one');p['vil_interp']=p.vil_interp.fillna(0).astype(int)
 for v in(PUB,VIL):p['log1p_'+v]=np.log1p(p[v])

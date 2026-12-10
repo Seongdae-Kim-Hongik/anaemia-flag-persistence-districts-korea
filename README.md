@@ -2,9 +2,9 @@
 
 Analysis code for the paper "Do district differences in anaemia flags at national health screening persist? Fourteen years of district data from the Republic of Korea".
 
-Author: Seongdae Kim, SNU College, Seoul National University, Seoul, Republic of Korea (ORCID 0000-0002-1525-0091). Version 1.0.0, MIT licence.
+Author: Seongdae Kim, SNU College, Seoul National University, Seoul, Republic of Korea (ORCID 0000-0002-1525-0091). Version 1.0.1, MIT licence.
 
-Archived on Zenodo: DOI to be added.
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25051742 (all versions).
 
 This repository contains code only. No raw data, processed panels, model results, figures or manuscript text are included. The two small files `config.json` and `models.csv` are the run configuration and model list of the main fitting-kit folder (`runs/K_main/`), written by step 3.
 
@@ -34,7 +34,7 @@ Paths are relative to the repository root.
 | `data/districts/district_codes_229.csv` | 229-district code table with columns `sigungu_cd, key, fbd_region` |
 | `data/population/sex_age_population_229x14.csv` | Resident population by district (`t`), year, sex and age bands `0-4, 5-9, 10-14, 15-19, 20-24, …, 80-84, 85+` |
 | `data/legacy/reference_screening.sqlite` | An earlier build of the screening case counts, table `region_year` with columns `fbd_region, year` and the anaemia-flag count column; used only in the cross-check section of step 1, which stops without it |
-| `data/covariates/covariates_v2.csv`, `data/covariates/covariates_v2_cell_status.csv` | District-year covariate panel with an `excluded` indicator, and its cell status table; step 2 asserts their SHA-256 prefixes |
+| `data/covariates/covariates.csv`, `data/covariates/covariates_cell_status.csv` | District-year covariate panel with an `excluded` indicator, and its cell status table; step 2 asserts their SHA-256 prefixes |
 | `area_map_229.csv` | District order table with columns `sigungu_cd, area, key, map_region` |
 | `graph_593.graph` | INLA adjacency graph of the 229 districts (593 edges); a copy is also expected in `kit/`, because the kit hashes its own files |
 | `data/criteria/criteria_versions.csv`, `data/criteria/conv/*_rows.txt` | Version table and text conversions of the National Health Screening implementation standards (step 1b only) |
